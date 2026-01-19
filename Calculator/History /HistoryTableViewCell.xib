@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="204" id="EwI-g0-8PS" customClass="HistoryTableViewCell" customModule="Calculator" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="204"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="EwI-g0-8PS" id="eeu-xu-Hc1">
+                <rect key="frame" x="0.0" y="0.0" width="393" height="204"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DOf-4f-16t">
+                        <rect key="frame" x="15.000000000000004" y="7.9999999999999982" width="41.333333333333343" height="20.333333333333329"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gY8-cf-x79">
+                        <rect key="frame" x="15.000000000000004" y="48.333333333333329" width="41.333333333333343" height="147.66666666666669"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="DOf-4f-16t" firstAttribute="top" secondItem="eeu-xu-Hc1" secondAttribute="top" constant="8" id="9X0-vW-YSc"/>
+                    <constraint firstItem="DOf-4f-16t" firstAttribute="leading" secondItem="eeu-xu-Hc1" secondAttribute="leading" constant="15" id="9qa-4k-kS3"/>
+                    <constraint firstItem="gY8-cf-x79" firstAttribute="top" secondItem="DOf-4f-16t" secondAttribute="bottom" constant="20" id="N0i-bI-hny"/>
+                    <constraint firstAttribute="bottom" secondItem="gY8-cf-x79" secondAttribute="bottom" constant="8" id="bpu-3k-Wwk"/>
+                    <constraint firstItem="gY8-cf-x79" firstAttribute="leading" secondItem="eeu-xu-Hc1" secondAttribute="leading" constant="15" id="d9k-7L-y34"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="expressionLabel" destination="gY8-cf-x79" id="NhJ-eG-b1a"/>
+                <outlet property="resultLable" destination="DOf-4f-16t" id="zeZ-pM-4fN"/>
+            </connections>
+            <point key="canvasLocation" x="-678.62595419847321" y="172.53521126760563"/>
+        </tableViewCell>
+    </objects>
+</document>
